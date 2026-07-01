@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LearnHub Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🎓 LearnHub Pro</h2>
+
+    <input type="text" id="search" placeholder="Search course..." onkeyup="searchCourse()">
+
+    <div>Enrolled: <span id="count">0</span></div>
+</header>
+
+<div class="container">
+
+    <div class="course">
+        <h3>HTML</h3>
+        <p>Web Basics</p>
+        <button onclick="enroll('HTML')">Enroll</button>
+    </div>
+
+    <div class="course">
+        <h3>CSS</h3>
+        <p>Design Websites</p>
+        <button onclick="enroll('CSS')">Enroll</button>
+    </div>
+
+    <div class="course">
+        <h3>JavaScript</h3>
+        <p>Interactive Web</p>
+        <button onclick="enroll('JavaScript')">Enroll</button>
+    </div>
+
+    <div class="course">
+        <h3>React</h3>
+        <p>Frontend Framework</p>
+        <button onclick="enroll('React')">Enroll</button>
+    </div>
+    <div class="course">
+        <h3>Node.JS</h3>
+        <p>Backend</p>
+        <button onclick="enroll('Node.JS')">Enroll</button>
+    </div>
+    <div class="course">
+        <h3>Express</h3>
+        <p>Node.js framework</p>
+        <button onclick="enroll('Express')">Enroll</button>
+    </div>
+    <div class="course">
+        <h3>MongoDB</h3>
+        <p>Database</p>
+        <button onclick="enroll('MongoDB')">Enroll</button>
+    </div>
+    <div class="course">
+        <h3>Bootstrap</h3>
+        <p>CSS framework</p>
+        <button onclick="enroll('Bootstrap')">Enroll</button>
+    </div>
+
+
+</div>
+
+<div class="panel">
+    <h3>📚 Enrolled Courses</h3>
+    <ul id="list"></ul>
+
+    <h4>Progress</h4>
+    <progress id="progress" value="0" max="100"></progress>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
